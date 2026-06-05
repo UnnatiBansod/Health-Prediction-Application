@@ -16,7 +16,7 @@
 
 ## Features
 - ✅ Full **CRUD** – Create, Read, Update, Delete patient records
-- ✅ **AI-powered health prediction** via Gemini (auto-fills Remarks)
+- ✅ **AI-powered health prediction** via Machine Learning Custom Pre-trained Model or Gemini (auto-fills Remarks)
 - ✅ **Input validation** (email format, DOB not future, numeric blood values)
 - ✅ **Persistent SQLite** storage (no database setup needed)
 - ✅ Color-coded **blood value badges** (normal vs abnormal)
@@ -56,6 +56,7 @@ mira_health/
 
 ### Prerequisites
 - Node.js 18+ → https://nodejs.org
+- Machine Learning trained model
 - Free Gemini API Key → https://aistudio.google.com/app/apikey
 
 ---
