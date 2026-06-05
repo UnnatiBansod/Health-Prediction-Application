@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+*.db
+*.sqlite3
+.env
+*.env
+.DS_Store
+Thumbs.db
